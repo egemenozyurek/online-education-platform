@@ -17,6 +17,15 @@ public class Course {
 	
 	private Instructor instructor;
 
+	public void setPrice(BigDecimal price) {
+		if(price.compareTo(BigDecimal.ZERO) < 0) {
+			System.out.println("Error: course price cannot be negative ! price set to 0");
+			this.price = BigDecimal.ZERO;
+		} else {
+			this.price = BigDecimal.ZERO;
+		}
+	}
+
 	
 
 }
